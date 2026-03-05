@@ -1,0 +1,7 @@
+project_id = "mkxiavupstquxqubhufk"
+
+[functions.match-analysis]
+verify_jwt = false
+
+[functions.football-fixtures]
+verify_jwt = false
